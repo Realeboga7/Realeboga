@@ -1,6 +1,6 @@
 Hello World! This is my profile
 # 💫 About Me:
-I'm currently in my postgrad studies.<br><br>Actively expanding my skills and tech stack.<br><br>Fun fact, I love sports (Football and Tennis)
+I'm currently pursuing my postgradraduate studies.<br><br>Actively expanding my skills and tech stack.<br><br>Fun fact, I love sports (Football and Tennis)
 
 
 ## 🌐 Socials:
